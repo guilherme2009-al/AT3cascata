@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Arendizados</title>
+</head>
+
+<body>
+    <header>
+        <h1 id="inicio">Acesso CSS</h1>
+
+        <nav>
+            <ul>
+                <li>
+                    <a href="#cascata">Cascata</a>
+                </li>
+                <li>
+                    <a href="#especificidade">Especificidade</a>
+                </li>
+                <li>
+                    <a href="#combinadores">Combinadores</a>
+                </li>
+                <li>
+                    <a href="#pseudo-classe">Pseudo-classe</a>
+                </li>
+                <li>
+                    <a href="#inline-block">Inline-block</a>
+                </li>
+                <li>
+                    <a href="#margin, padding e border">Margin, padding e border</a>
+                </li>
+                <li>
+                    <a href="#display">Display</a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+
+    <main>
+        <section>
+            <h2 id="cascata">Regra cascata</h2>
+            <div>
+                <p>
+                    Quando duas regras da mesma camada em cascata se aplicam e ambas têm igual
+                    especificidade, aquela que for definida por último na folha de estilo é a que será utilizada.
+                <p>Cascata agiliza na resoluçao dos conflitos do CSS:</p>
+                </p>
+                <ol>
+                    <li>Herança</li>
+                    <li>Origem do Estilo</li>
+                    <li>Ordem de Declaração</li>
+                </ol>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2 id="especificidade">Especificidade</h2>
+            <div>
+                <p>
+                    A especificidade é uma regra usada pelos navegadores para determinar quais estilos CSS devem ser
+                    aplicados a um elemento quando há múltiplas regras conflitantes.
+                <p>Especificidade muda o que a cascata pode fazer:</p>
+                </p>
+                <ol>
+                    <li>Seletor de classe</li>
+                    <li>Seletor elemento</li>
+                    <li>Seletor ID</li>
+                </ol>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2 id="combinadores">Combinadores</h2>
+            <div>
+                <p>
+                    Os combinadores são usados para definir a relação entre seletores ou seja, como os elementos HTML se
+                    relacionam entre si dentro da estrutura do documento.
+                <p>Combinadores são essenciais para a organização do CSS:</p>
+                </p>
+                <ol>
+                    <li>Filho direto</li>
+                    <li>Irmão adjacente</li>
+                    <li>Irmao geral</li>
+                </ol>
+                <h3>Exemplo</h3>
+                <ol type="A">
+                    <li>ul > li</li>
+                    <li>h2 + p</li>
+                    <li>h2 ~ p</li>
+                </ol>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2 id="pseudo-classe">Pseudo-classe</h2>
+            <div>
+                <p>
+                    Uma palavra-chave adicionada a um seletor que especifica um estado especial do elemento.
+                    Sendo usadas para aplicar estilos a elementos com base em seu estado ou posição no DOM,
+                    sem a necessidade de adicionar classes extras no HTML.
+                </p>
+                <h3>Como e usada</h3>
+                <ol>
+                    <li><strong><mark>first-child</mark></strong>: Seleciona um elemento que é o primeiro filho de seu pai no DOM, ou seja, dentro de um container, só
+                    vai pegar o primeiro elemento do tipo que você especificar.</li>
+                    <li><strong><mark>last-child</mark></strong>: Seleciona o último filho de um elemento pai, independentemente do tipo de elemento,se você tem vários
+                    elementos dentro de um container vai selecionar o último elemento que estiver ali
+                    dentro, independente da tag.</li>
+                    <li><strong><mark>nth-child</mark></strong>: Uma das mais poderosas e úteis do CSS quando você quer selecionar elementos com base em sua posição
+                    dentro do pai.</li>
+                    <li><strong><mark>nth-of-type</mark></strong>nth-of-type: Seleciona o enésimo elemento de um tipo específico entre os irmãos de um
+                    mesmo pai, usar quando que contar apenas elementos do mesmo tipo.</li>
+                </ol>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2 id="inline-block">Inline-block</h2>
+            <div>
+                <p>
+                    É um valor da propriedade CSS display, usado para definir como um elemento é exibido na página.
+                </p>
+
+                <h3>A onde utilizar</h3>
+
+                <ol>
+                    <li>Alinhar elementos lado a lado</li>
+                    <li>Definir tamanho (largura, altura)</li>
+                    <li>Aplicar padding e margin vertical</li>
+                    <li>Evitar float ou flex em estruturas simples</li>
+                    <li>Criar layouts horizontais simples sem grid/flexbox</li>
+                </ol>
+            </div>
+        </section>
+
+<hr>
+
+        <section>
+            <h2 id="margin, padding e border">Margin, padding e border</h2>
+            <div>
+                <p>Essas três propriedades são essenciais no CSS e fazem parte do que chamamos de box model (modelo de
+                    caixa), que define como os elementos HTML ocupam espaço na tela.</p>
+
+                <h3>Erros comuns</h3>
+
+               <h4>Erros</h4>
+                <ol type="1">
+                    <li>Margens não somam na vertical</li>
+                    <li>Padding ultrapassando a largura</li>
+                    <li>Usar margin para espaçar dentro</li>
+                </ol>
+
+                <h4>Correção</h4>
+                <ol type="1">
+                    <li>Isso é colapso de margem</li>
+                    <li>Use box-sizing: border-box</li>
+                    <li>Use padding, não margin</li>
+                </ol>
+            </div>
+        </section>
+
+<hr>
+
+        <section>
+            <h2 id="display">Display</h2>
+            <div>
+                <p>A propriedade display define o tipo de caixa que o navegador deve usar para renderizar um elemento.
+                Ela controla se o elemento fica em linha, em bloco, invisível ou se funciona como layout flexível ou em grade.</p>
+
+                <ol>
+                    <li><strong><mark>Block</mark></strong>: Ocupa linha inteira, aceita tamanho</li>
+                    <li><strong><mark>Inline</mark></strong>: Linha atual, não aceita largura/altura</li>
+                    <li><strong><mark>Inline-block</mark></strong>: Linha atual, aceita largura/altura</li>
+                    <li><strong><mark>None</mark></strong><mark>None</mark>: Elemento some completamente</li>
+                    <li><strong><mark>Flex</mark></strong>: Layout flexível com alinhamentos</li>
+                    <li><strong><mark>Grid</mark></strong>: Layout em colunas e linhas</li>
+                </ol>
+            </div>
+        </section>
+
+
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+ol {
+    padding-inline: 3rem;
+}
+
+hr {
+    padding-inline: 1rem;
+}
+
+h3 {
+    align-items: center;
+    padding-inline: rem;
+}
+
+h4 {
+    align-items: center;
+    padding-inline: 1rem;
+}
+
+mark {
+      background-color: lightgray; 
+      color: black;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 1rem;
+    background: rgb(128, 127, 127);
+    height: 4rem;
+    color: white;
+}
+
+header ul {
+    display: flex;
+    gap: 3rem;
+
+    list-style: none;
+
+    li:hover {
+        transform: scale(1.1);
+    }
+
+    a {
+        color: white;
+        text-decoration: none;
+    }
+}
+
+div {
+  margin: 10px; 
+  padding: 5px; 
+}
+
+body {
+    padding: 20px;
+}
